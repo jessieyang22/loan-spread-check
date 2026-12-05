@@ -1,0 +1,40 @@
+Filers fetched: 297. Kept: 132. Dropped: {'no 10-K balance sheet': 84, 'no revenue tag or under $10M': 77, 'stale (last 10-K before 2025)': 4}
+
+Line coverage (share of kept filers with a value for the fiscal year), and share a single best tag would catch
+  revenue                 100% have via any tag,   51% via the best single tag (4 tags used)
+  cogs                     59% have via any tag,   39% via the best single tag (2 tags used)
+  gross_profit             47% have via any tag,   47% via the best single tag (1 tags used)
+  operating_income         84% have via any tag,   84% via the best single tag (1 tags used)
+  dna                      97% have via any tag,   64% via the best single tag (4 tags used)
+  interest_expense         64% have via any tag,   36% via the best single tag (4 tags used)
+  net_income              100% have via any tag,   97% via the best single tag (2 tags used)
+  cfo                     100% have via any tag,   99% via the best single tag (2 tags used)
+  cfi                      98% have via any tag,   98% via the best single tag (2 tags used)
+  cff                     100% have via any tag,   99% via the best single tag (2 tags used)
+  fx_effect                38% have via any tag,   38% via the best single tag (1 tags used)
+  capex                    80% have via any tag,   70% via the best single tag (2 tags used)
+  cash_change              98% have via any tag,   84% via the best single tag (2 tags used)
+  cash                     99% have via any tag,   83% via the best single tag (2 tags used)
+  current_assets           84% have via any tag,   84% via the best single tag (1 tags used)
+  total_assets            100% have via any tag,  100% via the best single tag (1 tags used)
+  current_liabilities      84% have via any tag,   84% via the best single tag (1 tags used)
+  total_liabilities        86% have via any tag,   86% via the best single tag (1 tags used)
+  equity                  100% have via any tag,   94% via the best single tag (2 tags used)
+  liab_and_equity         100% have via any tag,  100% via the best single tag (1 tags used)
+  debt_noncurrent          58% have via any tag,   47% via the best single tag (3 tags used)
+  debt_current             49% have via any tag,   34% via the best single tag (4 tags used)
+  debt_total               57% have via any tag,   52% via the best single tag (2 tags used)
+
+Revenue tags used: [('RevenueFromContractWithCustomerExcludingAssessedTax', 67), ('Revenues', 59), ('RevenueFromContractWithCustomerIncludingAssessedTax', 5), ('RevenuesNetOfInterestExpense', 1)]
+Tie-outs (pass / testable)
+  tie_assets_equal_liab_and_equity           132/132 (100%)
+  tie_assets_equal_liab_plus_equity          89/114 (78%)
+  tie_gross_profit_equals_rev_less_cogs      54/56 (96%)
+  tie_cash_flow_sums_to_cash_change          118/128 (92%)
+
+Debt basis: [('noncurrent+current', 57), ('no debt tag', 34), ('LongTermDebt', 30), ('noncurrent only', 8), ('current only', 3)]
+EBITDA computable and positive for 81 of 132
+Illustrative covenant breaches: {'current_ratio': 21, 'fccr_proxy': 21, 'debt_to_ebitda': 19, 'interest_coverage': 26}
+Leverage test flips between 'noncurrent debt tag only' and 'noncurrent+current': 1 of 53
+Filers with at least one illustrative breach: 55 of 132
+Filers where all four covenant ratios can be computed: 63 of 132

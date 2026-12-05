@@ -1,0 +1,5 @@
+data/raw/
+fetch.log
+__pycache__/
+.pytest_cache/
+*.pyc
